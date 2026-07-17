@@ -1,0 +1,1026 @@
+:root {
+    --bg-color: #F2E8D9;
+    --text-red: #D22B2B;
+    --text-dark: #1A1A1A;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.hero-section {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    padding: 2rem;
+    background-color: #f7f2ea;
+    background-image: url('https://www.transparenttextures.com/patterns/rice-paper-2.png');
+}
+
+.hero-container-new {
+    position: relative;
+    width: 100%;
+    max-width: 1400px;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    z-index: 2;
+}
+
+.hero-header-new {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 2rem 4rem;
+}
+
+.hindi-title-new {
+    font-family: 'Oswald', serif;
+    color: #cda34f;
+    font-size: 3.5rem;
+    font-weight: 500;
+}
+
+.english-title-new {
+    font-family: 'Oswald', serif;
+    color: #111;
+    font-size: 2rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+}
+
+.hero-center-new {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    position: relative;
+    padding-left: 5%;
+}
+
+/* Taj Arch */
+.taj-arch-container {
+    flex: 0.3;
+    height: 100%;
+    display: flex;
+    align-items: flex-end;
+    position: relative;
+    z-index: 5;
+}
+
+.taj-arch {
+    width: 300px;
+    height: 80%;
+    border: 2px solid #333;
+    border-bottom: none;
+    border-top-left-radius: 150px;
+    border-top-right-radius: 150px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.taj-arch::before {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 20px;
+    background: #333;
+}
+
+.taj-illustration {
+    width: 150%;
+    height: auto;
+    mix-blend-mode: multiply;
+    opacity: 0.8;
+    filter: sepia(1) hue-rotate(5deg) contrast(1.2);
+}
+
+/* Right Content */
+.hero-text-content {
+    flex: 0.8;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 4;
+}
+
+.india-banner {
+    width: 150%;
+    margin-left: -50%; /* extend behind the arch */
+    background-color: #f0c38e;
+    background-image: url('https://www.transparenttextures.com/patterns/arabesque.png');
+    padding: 1rem 0;
+    display: flex;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.hero-india-text {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15vw;
+    font-weight: 700;
+    line-height: 0.85;
+    color: #9a1a24;
+    text-shadow: 2px 2px 0 #4a0d11, -1px -1px 0 #ff6b77, 4px 4px 10px rgba(0,0,0,0.3);
+    margin: 0;
+    letter-spacing: -0.05em;
+    padding-left: 20%;
+}
+
+.hero-culture-text {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 8vw;
+    font-weight: 400;
+    color: #111;
+    letter-spacing: 0.1em;
+    margin-top: 1rem;
+    margin-left: 10%;
+}
+
+.explore-btn {
+    margin-top: 2rem;
+    margin-left: 10%;
+    padding: 0.8rem 3rem;
+    background: #46817c;
+    border: 2px solid #2a524e;
+    border-radius: 50px;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    transition: background 0.3s;
+}
+
+.explore-btn:hover {
+    background: #2a524e;
+}
+
+.btn-ornament {
+    font-size: 1.5rem;
+    color: #a8d1cb;
+}
+
+.hero-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    z-index: 5;
+}
+
+.brand-name {
+    font-family: 'Oswald', sans-serif;
+    color: var(--text-dark);
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.orange-card {
+    position: absolute;
+    left: -5%; /* Move to left behind Taj */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 45vw; /* Enlarged */
+    min-width: 400px;
+    height: 75vh; /* Enlarged */
+    min-height: 500px;
+    background-color: #F37D35; /* Orange color */
+    border-radius: 4rem; /* Curved edges */
+    z-index: 0; /* Behind INDIA text (1) and Taj Mahal (3) */
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+
+@media (max-width: 768px) {
+    .hindi-title, .english-title {
+        font-size: 1.5rem;
+    }
+    
+    .hero-bg-text {
+        font-size: 35vw;
+    }
+    
+    .brand-name {
+        font-size: 1.2rem;
+    }
+}
+
+.section-two {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000; /* Dark background */
+    padding: 6rem 2rem;
+}
+
+.s2-container {
+    display: flex;
+    max-width: 1300px;
+    width: 100%;
+    gap: 4rem;
+    z-index: 2;
+    align-items: center;
+}
+
+.s2-left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.s2-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid #ccc;
+    padding: 0.3rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    width: fit-content;
+    background: transparent;
+    color: #fff;
+    border: 1px solid #333;
+}
+.s2-label .dot {
+    width: 8px;
+    height: 8px;
+    background-color: #0055ff;
+    border-radius: 50%;
+}
+
+.s2-heading {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    color: #fff;
+    letter-spacing: -0.03em;
+}
+
+.s2-desc {
+    font-size: 1.1rem;
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.s2-button {
+    background: #fff;
+    color: #000;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    width: fit-content;
+    margin-top: 1rem;
+    transition: background 0.2s;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.s2-button:hover { background: #ddd; }
+
+.s2-right {
+    flex: 1.3;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.fade-in-up {
+    animation: fadeInUp 1s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.s2-bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    opacity: 0.4; /* Slightly dim so text is readable */
+}
+
+/* Restore Gallery Wrapper */
+.gallery-wrapper {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.gallery-card {
+    position: relative;
+    border-radius: 24px;
+    overflow: hidden;
+    flex: 1;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5); /* Stronger shadow on dark bg */
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+    display: block;
+}
+
+.card-1 { height: 420px; transform: translateY(-30px); }
+.card-2 { height: 320px; transform: translateY(20px); }
+.card-3 { height: 260px; transform: translateY(-10px); }
+
+.card-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 2rem 1.5rem 1.5rem 1.5rem;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+    color: #fff;
+    border-bottom-left-radius: 24px;
+    border-bottom-right-radius: 24px;
+}
+.card-caption h4 { margin-bottom: 0.2rem; font-size: 1.1rem; font-weight: 600;}
+.card-caption p { font-size: 0.85rem; opacity: 0.9; margin: 0;}
+
+@media (max-width: 900px) {
+    .s2-container { flex-direction: column; }
+    .gallery-wrapper { flex-direction: column; }
+    .card-1, .card-2, .card-3 { transform: none; width: 100%; height: 300px; }
+    .s2-heading { font-size: 2.5rem; }
+}
+
+/* =========================================
+   SECTION THREE (Fey UI Style)
+   ========================================= */
+.section-three {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #0c0c0c;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem 2rem;
+    overflow: hidden;
+}
+
+.s3-bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    opacity: 0.3;
+}
+
+.s3-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(12, 12, 12, 0.6);
+    z-index: 1;
+}
+
+.s3-content-wrapper {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-w: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.s3-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.s3-gradient-text {
+    font-size: 4rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    background: linear-gradient(135deg, #ffffff, #aaaaaa, #555555);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+}
+
+.s3-subtitle {
+    font-size: 1.2rem;
+    color: #aaa;
+}
+
+.s3-ui-container {
+    display: flex;
+    gap: 1rem;
+    width: 100%;
+    max-width: 1200px;
+    height: 600px;
+}
+
+/* Vertical Accordion Panels */
+.s3-panels {
+    display: flex;
+    flex: 2;
+    gap: 0.5rem;
+    height: 100%;
+}
+
+.s3-panel {
+    position: relative;
+    flex: 1;
+    background: rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: flex 0.6s cubic-bezier(0.25, 1, 0.5, 1), background 0.3s ease;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+}
+
+.s3-panel:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.s3-panel.active {
+    flex: 4;
+    background: rgba(255, 255, 255, 0.1);
+    cursor: default;
+}
+
+.s3-panel-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #aaa;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    transform: rotate(-90deg);
+    transition: opacity 0.3s;
+}
+
+.s3-panel.active .s3-panel-title {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.s3-panel-content {
+    position: absolute;
+    inset: 0;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease 0.2s;
+    pointer-events: none;
+}
+
+.s3-panel.active .s3-panel-content {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.s3-panel-content h3 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+}
+
+.s3-panel-content p {
+    font-size: 0.9rem;
+    color: #ccc;
+    line-height: 1.5;
+}
+
+.s3-panel-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    opacity: 0.5; /* Dimmed slightly when not active */
+    transition: opacity 0.4s ease, transform 0.8s ease;
+}
+
+.s3-panel:hover .s3-panel-bg {
+    opacity: 0.7;
+    transform: scale(1.05);
+}
+
+.s3-panel.active .s3-panel-bg {
+    opacity: 0.9;
+    transform: scale(1);
+}
+
+/* Ensure title and content stay above the image */
+.s3-panel-title, .s3-panel-content {
+    z-index: 2;
+}
+
+@media (max-width: 900px) {
+    .s3-ui-container { flex-direction: column; height: auto; }
+    .s3-mockup-card { height: 300px; }
+    .s3-gradient-text { font-size: 2.5rem; }
+}
+
+/* =========================================
+   SECTION FOUR (3D Carousel Gallery)
+   ========================================= */
+.section-four {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #000;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem 2rem;
+    overflow: hidden;
+}
+
+.s4-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.s4-header h2 {
+    font-size: 3rem;
+    font-weight: 400;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: -0.02em;
+    line-height: 1.2;
+    color: #f1f1f1;
+}
+
+.s4-gallery-container {
+    perspective: 1200px;
+    width: 100%;
+    max-width: 1000px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    margin-bottom: 3rem;
+}
+
+.s4-gallery {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.s4-card {
+    position: absolute;
+    width: 260px;
+    height: 380px;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: all 0.5s ease;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+    background: #111;
+}
+
+.s4-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.s4-card-caption {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    text-align: center;
+    font-size: 1rem;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fff;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.8);
+}
+
+/* 3D Positioning */
+.s4-card.far-left {
+    transform: translateX(-350px) translateZ(-300px) rotateY(35deg);
+    opacity: 0.4;
+    z-index: 1;
+}
+
+.s4-card.near-left {
+    transform: translateX(-200px) translateZ(-150px) rotateY(20deg);
+    opacity: 0.7;
+    z-index: 2;
+}
+
+.s4-card.center {
+    transform: translateX(0) translateZ(0) rotateY(0);
+    opacity: 1;
+    z-index: 3;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.8);
+}
+
+.s4-card.near-right {
+    transform: translateX(200px) translateZ(-150px) rotateY(-20deg);
+    opacity: 0.7;
+    z-index: 2;
+}
+
+.s4-card.far-right {
+    transform: translateX(350px) translateZ(-300px) rotateY(-35deg);
+    opacity: 0.4;
+    z-index: 1;
+}
+
+.s4-cta {
+    padding: 1rem 2.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #000;
+    background: #fff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+.s4-cta:hover {
+    transform: scale(1.05);
+    background: #eaeaea;
+}
+
+/* Ensure original items transition smoothly */
+.s4-header, .s4-gallery-container, .s4-cta {
+    transition: opacity 0.3s ease;
+}
+
+/* Expanded UI container */
+.s4-expanded-ui {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0c0c0c;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+.s4-expanded-ui.hidden {
+    display: none;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.expanded-title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 4rem;
+    font-weight: 700;
+    font-family: 'Inter', sans-serif;
+    color: #fff;
+    opacity: 0;
+    z-index: 20;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+}
+
+.expanded-title.visible {
+    opacity: 1;
+}
+
+/* Strip Container */
+.strip-container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    gap: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+.strip-img {
+    flex: 1;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    transition: all 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.strip-img::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    transition: background 0.3s ease;
+}
+
+.strip-img:hover::after {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.strip-img span {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 1.2rem;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+/* Scattered State Transitions */
+.strip-container.scattered .strip-img {
+    position: absolute;
+    flex: none; /* release flexbox */
+}
+
+.strip-container.scattered .strip-img span {
+    opacity: 0; /* hide the text in scattered mode */
+}
+
+.strip-container.scattered .strip-img::after {
+    background: transparent;
+}
+
+/* Hardcoded scattered positions (resembling a chaotic gallery) */
+.strip-container.scattered .strip-img:nth-child(1) { width: 250px; height: 350px; top: 10%; left: 5%; transform: rotate(-5deg); }
+.strip-container.scattered .strip-img:nth-child(2) { width: 300px; height: 400px; top: 40%; left: 20%; transform: rotate(2deg); }
+.strip-container.scattered .strip-img:nth-child(3) { width: 200px; height: 250px; top: 15%; left: 40%; transform: rotate(8deg); }
+.strip-container.scattered .strip-img:nth-child(4) { width: 350px; height: 250px; top: 60%; left: 50%; transform: rotate(-3deg); }
+.strip-container.scattered .strip-img:nth-child(5) { width: 220px; height: 300px; top: 20%; left: 70%; transform: rotate(-10deg); }
+.strip-container.scattered .strip-img:nth-child(6) { width: 280px; height: 200px; top: 70%; left: 10%; transform: rotate(6deg); }
+.strip-container.scattered .strip-img:nth-child(7) { width: 200px; height: 280px; top: 65%; left: 80%; transform: rotate(-2deg); }
+
+/* =========================================
+   MENU OVERLAY
+   ========================================= */
+.menu-open-btn {
+    position: fixed;
+    top: 30px;
+    right: 40px;
+    z-index: 50;
+    background: transparent;
+    border: none;
+    color: #111;
+    font-family: 'Inter', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.menu-open-btn::after {
+    content: '\2261'; /* Hamburger icon */
+    font-size: 1.8rem;
+    margin-top: -2px;
+}
+
+.menu-overlay {
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(135deg, #fcd5ce, #f8edeb, #fae1dd);
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    transition: opacity 0.4s ease, visibility 0.4s;
+    visibility: visible;
+    opacity: 1;
+}
+
+.menu-overlay.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.menu-container {
+    background: #0a0a0a;
+    width: 100%;
+    max-width: 1300px;
+    height: 85vh;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    color: #fff;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.2);
+}
+
+.menu-top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 3rem;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.menu-logo {
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.menu-close {
+    font-size: 1rem;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.menu-close:hover {
+    color: #ccc;
+}
+
+.menu-content {
+    display: flex;
+    flex: 1;
+}
+
+.menu-left {
+    flex: 1;
+    border-right: 1px solid rgba(255,255,255,0.05);
+    padding: 3rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-project-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 2rem;
+}
+
+.menu-project-details {
+    display: flex;
+    gap: 3rem;
+    margin-bottom: auto;
+}
+
+.menu-project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.menu-project-info .label {
+    font-size: 0.7rem;
+    color: #888;
+    text-transform: uppercase;
+}
+
+.menu-project-info .value {
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.menu-project-info .link {
+    text-decoration: underline;
+    color: #fff;
+}
+
+.menu-footer {
+    font-size: 0.75rem;
+    color: #666;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.menu-socials {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+    color: #aaa;
+}
+
+.menu-right {
+    flex: 1.5;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.menu-nav {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.menu-link {
+    display: flex;
+    align-items: center;
+    padding: 1rem 3rem;
+    font-size: 5rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    transition: all 0.3s;
+}
+
+.menu-link .arrow {
+    font-size: 2rem;
+    margin-right: 1rem;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s;
+}
+
+.menu-link.active, .menu-link:hover {
+    background: #fff;
+    color: #000;
+}
+
+.menu-link.active .arrow, .menu-link:hover .arrow {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 900px) {
+    .s4-header h2 { font-size: 2rem; }
+    .s4-gallery-container { height: 350px; }
+    .s4-card { width: 180px; height: 260px; }
+    .s4-card.far-left { transform: translateX(-150px) translateZ(-300px) rotateY(35deg); opacity: 0; }
+    .s4-card.near-left { transform: translateX(-100px) translateZ(-150px) rotateY(20deg); }
+    .s4-card.near-right { transform: translateX(100px) translateZ(-150px) rotateY(-20deg); }
+    .s4-card.far-right { transform: translateX(150px) translateZ(-300px) rotateY(-35deg); opacity: 0; }
+    
+    .menu-content { flex-direction: column; }
+    .menu-left { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.05); padding: 2rem; }
+    .menu-project-img { height: 150px; }
+    .menu-link { font-size: 3rem; padding: 1rem 2rem; }
+    .menu-link .arrow { font-size: 1.5rem; }
+}
