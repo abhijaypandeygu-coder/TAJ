@@ -16,17 +16,35 @@ This primary directory contains the beautiful Vanilla HTML/CSS/JS landing page:
 - `index.html`: The core structure and interactions.
 - `style.css`: All the custom styling, media queries, and animations.
 
-*(Note: The interactive 3D monument carousel is located in the `try 2` React project folder).*
+Additionally, this repository contains React-based sub-projects:
+- `try 2`: Contains the interactive 3D monument carousel (React + Vite).
+- `AGRA`: Contains a modern, component-based Tourism Page application (React + Vite).
 
 ## How to Run
 
+### Main Landing Page
 1. Open a terminal in this root directory (`OPEN_AI`).
 2. Run a local development server. If you have Node installed, you can use:
    ```bash
    npx http-server
    ```
 3. Open the provided `localhost` link in your browser.
-4. To test the 3D Carousel linkage, make sure your React app in the `try 2` folder is running simultaneously on `http://localhost:5173`.
+
+### React Sub-projects (`try 2` & `AGRA`)
+To run either of the React projects (e.g., to test the 3D Carousel linkage in `try 2` or the Tourism Page in `AGRA`):
+1. Navigate into the respective directory:
+   ```bash
+   cd "try 2" # or cd AGRA
+   ```
+2. Install dependencies if you haven't already:
+   ```bash
+   npm install
+   ```
+3. Start the Vite development server:
+   ```bash
+   npm run dev
+   ```
+4. The React app will typically run on `http://localhost:5173`. Make sure it's running simultaneously if the main landing page links to it.
 
 ---
 *Built with passion for celebrating India's rich and vibrant culture.*
